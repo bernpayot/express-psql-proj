@@ -1,0 +1,13 @@
+<html>
+    <head>
+        <title><%= title %></title>
+    </head>
+    <body>
+        <a href="/new">New Username</a>            
+        <% users.forEach(user => { %>
+            <li>
+                ID: <%= user.username %>
+            </li>
+        <% }); %>
+    </body>
+</html>
